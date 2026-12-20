@@ -1,0 +1,31 @@
+WIXYBOT — PACK DU SITE
+
+Fichiers à déposer à la racine du dépôt GitHub wixybot-site :
+- index.html
+- conditions.html
+- confidentialite.html
+- style.css
+- script.js
+
+Après l'envoi, choisissez « Commit changes ». GitHub Pages republiera le site automatiquement.
+
+LIENS APRÈS PUBLICATION
+Accueil : https://wixybot.github.io/wixybot-site/
+Conditions : https://wixybot.github.io/wixybot-site/conditions.html
+Confidentialité : https://wixybot.github.io/wixybot-site/confidentialite.html
+
+ÉLÉMENTS À FAIRE VALIDER PAR LE PARENT RESPONSABLE AVANT DE PRÉSENTER LES PAGES LÉGALES COMME DÉFINITIVES
+1. Confirmer l'identité juridique de l'adulte responsable du traitement. « Wixy » est indiqué comme nom public et ne doit pas être présenté comme un nom civil si c'est un pseudonyme.
+2. Définir les durées de conservation des données et la procédure de suppression. Actuellement, le bot ne prévoit pas de purge automatique et ne supprime pas les données au départ d'un serveur.
+3. Déterminer la base juridique de chaque traitement réel.
+4. Confirmer comment fonctionnent les sauvegardes Discord, dans quel serveur/salon elles sont envoyées et qui peut y accéder.
+5. Faire approuver la clause de limitation/suspension en cas d'abus dans les conditions d'utilisation.
+6. Tester que WixyBot.confidentialite@outlook.com et WixyBot.support@outlook.com sont bien accessibles et surveillées par l'adulte responsable.
+7. Vérifier les permissions Discord et les intents réellement activés en comparant avec le code exécuté.
+
+LOGO
+Le chemin Windows communiqué (C:/Users/.../WixyBot-logo.png) n'est pas inclus dans le pack car il pointe vers un fichier local sur votre ordinateur. Le site utilise donc un monogramme « W. » temporaire. Pour ajouter le vrai logo, téléversez le PNG à la racine du dépôt, puis il faudra modifier le balisage de la marque dans les trois pages.
+
+DESIGN
+Palette : orange #FF6A2C, violet #9333EA, anthracite #1B1E24 et blanc cassé #F2F2F2.
+Les polices Manrope et DM Mono sont chargées depuis Google Fonts. Le site conserve une police de secours si ce service externe n'est pas accessible.
